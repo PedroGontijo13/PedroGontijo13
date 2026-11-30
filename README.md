@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://rishavanand.github.io/static/images/greetings.gif" width="100%" alt="banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5B21B6,100:0EA5E9&height=160&section=header&text=Pedro%20Gontijo&fontColor=ffffff&fontSize=42&animation=fadeIn" width="100%" alt="Pedro Gontijo"/>
 
 # Pedro Gontijo
 
@@ -46,6 +46,20 @@ Confortável com algoritmos complexos e pipelines de bundle/transpilação TypeS
 **🚀 Liderança de produto**
 Já liderei frente técnica de múltiplos produtos digitais simultâneos — da concepção ao
 deploy, coordenando prioridades, arquitetura e entrega.
+
+---
+
+## Projetos em destaque
+
+| Projeto | O que é | Stack | Demo |
+| --- | --- | --- | --- |
+| [Hellobrain — Redesign](https://github.com/PedroGontijo13/prototipoHelloBrain) | Redesign de e-commerce com design system próprio e páginas de produto | Next.js 16 · React 19 · TypeScript · Tailwind | [ver](https://prototipo-hello-brain.vercel.app) |
+| [TVTech](https://github.com/PedroGontijo13/tvtech-site) | Landing page com cidade cyberpunk 3D guiada pelo scroll | Next.js · Three.js · Tailwind | [ver](https://tvtech-site.vercel.app) |
+| [Lenta Store](https://github.com/PedroGontijo13/lenta-store) | E-commerce com carrinho e checkout | Next.js · Zustand · Stripe | [ver](https://lenta-store.vercel.app) |
+| [Coin Converter](https://github.com/PedroGontijo13/coin-converter) | Conversor de moedas com cotação em tempo real | Next.js · TypeScript · Axios | [ver](https://coin-converter-omega.vercel.app) |
+| [Note App](https://github.com/PedroGontijo13/note-app) | App de notas com busca | React | [ver](https://note-app-wheat-one.vercel.app) |
+
+> Boa parte do meu trabalho com clientes (CRMs, dashboards de campanha, automações) fica em repositórios privados.
 
 ---
 
@@ -96,11 +110,11 @@ deploy, coordenando prioridades, arquitetura e entrega.
 
 <div align="center">
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=pedrogontijo13&theme=vue-dark&hide_border=true)
+![GitHub Streak](https://streak-stats.demolab.com/?user=pedrogontijo13&theme=vue-dark&hide_border=true&locale=pt_BR)
 
-![GitHub Stats](https://github-readme-stats-eight-theta.vercel.app/api?username=pedrogontijo13&show_icons=true&theme=vue-dark&hide_border=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=pedrogontijo13&show_icons=true&theme=vue-dark&hide_border=true)
 
-![Top Langs](https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=pedrogontijo13&layout=compact&theme=vue-dark&hide_border=true)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=pedrogontijo13&layout=compact&theme=vue-dark&hide_border=true)
 
 </div>
 
