@@ -112,9 +112,9 @@ deploy, coordenando prioridades, arquitetura e entrega.
 
 ![GitHub Streak](https://streak-stats.demolab.com/?user=pedrogontijo13&theme=vue-dark&hide_border=true&locale=pt_BR)
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=pedrogontijo13&show_icons=true&theme=vue-dark&hide_border=true)
+![GitHub Stats](assets/stats.svg)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=pedrogontijo13&layout=compact&theme=vue-dark&hide_border=true)
+![Top Langs](assets/top-langs.svg)
 
 </div>
 
