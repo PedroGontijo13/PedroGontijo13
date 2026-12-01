@@ -55,9 +55,9 @@ deploy, coordenando prioridades, arquitetura e entrega.
 | --- | --- | --- | --- |
 | [Hellobrain — Redesign](https://github.com/PedroGontijo13/prototipoHelloBrain) | Redesign de e-commerce com design system próprio e páginas de produto | Next.js 16 · React 19 · TypeScript · Tailwind | [ver](https://prototipo-hello-brain.vercel.app) |
 | [TVTech](https://github.com/PedroGontijo13/tvtech-site) | Landing page com cidade cyberpunk 3D guiada pelo scroll | Next.js · Three.js · Tailwind | [ver](https://tvtech-site.vercel.app) |
-| [Lenta Store](https://github.com/PedroGontijo13/lenta-store) | E-commerce com carrinho e checkout | Next.js · Zustand · Stripe | [ver](https://lenta-store.vercel.app) |
-| [Coin Converter](https://github.com/PedroGontijo13/coin-converter) | Conversor de moedas com cotação em tempo real | Next.js · TypeScript · Axios | [ver](https://coin-converter-omega.vercel.app) |
-| [Note App](https://github.com/PedroGontijo13/note-app) | App de notas com busca | React | [ver](https://note-app-wheat-one.vercel.app) |
+| [Lenta Store](https://github.com/PedroGontijo13/lenta-store) | E-commerce de periféricos gamer com carrinho persistente e checkout | Next.js · Zustand · Stripe | [ver](https://lenta-store.vercel.app) |
+| [Coin Converter](https://github.com/PedroGontijo13/coin-converter) | Conversor de moedas com cotação do dia e gráfico de 30 dias | Next.js · TypeScript · Tailwind | [ver](https://coin-converter-omega.vercel.app) |
+| [Note App](https://github.com/PedroGontijo13/note-app) | Quadro de notas adesivas com busca, edição e cores | React · Vite | [ver](https://note-app-wheat-one.vercel.app) |
 
 > Boa parte do meu trabalho com clientes (CRMs, dashboards de campanha, automações) fica em repositórios privados.
 
