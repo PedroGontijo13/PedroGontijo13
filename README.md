@@ -2,8 +2,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:5B21B6,100:0EA5E9&height=160&section=header&text=Pedro%20Gontijo&fontColor=ffffff&fontSize=42&animation=fadeIn" width="100%" alt="Pedro Gontijo"/>
 
-# Pedro Gontijo
-
 ### Full Stack Developer · .NET & React · CRM, Funis de Vendas & Automação
 
 Desenvolvedor full stack pleno/sênior (C#/.NET + React/TypeScript), autodidata desde 2019.
